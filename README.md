@@ -1,6 +1,6 @@
 # 🎵 Spotify Now Playing SVG
 
-[![Spotify Now Playing](https://sebastian-judicative-valorie.ngrok-free.dev/now-playing.svg)](https://sebastian-judicative-valorie.ngrok-free.dev/now-playing)
+[![Spotify Now Playing](https://spot-lime-theta.vercel.app//now-playing.svg)](https://open.spotify.com/user/b9ey16s07gxkcqysdfqi5njvp)
 
 A lightweight Node.js service that displays your **current Spotify track** as a dynamic SVG image.  
 Perfect for GitHub READMEs, portfolios, or anywhere you want a live “Now Playing” badge.
